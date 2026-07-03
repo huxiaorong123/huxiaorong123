@@ -1,16 +1,29 @@
-## Hi there 👋
+# Xiaorong Hu / 胡小荣
 
-<!--
-**huxiaorong123/huxiaorong123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Ph.D. student at the National Innovation Institute of Defense Technology, Academy of Military Sciences. My academic discipline is Computer Science and Technology.
 
-Here are some ideas to get you started:
+My research focuses on camera pose estimation, visual localization, 3D vision, and robust perception in challenging environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Affiliation
+
+National Innovation Institute of Defense Technology, Academy of Military Sciences
+
+## Discipline
+
+Computer Science and Technology
+
+## Research Interests
+
+- Camera pose estimation
+- Visual localization
+- 3D computer vision
+- Feature matching and geometric verification
+- Robust visual perception
+
+## Contact
+
+Email: 2318049677@qq.com
+
+## OpenReview
+
+This GitHub profile is used as my public academic homepage for OpenReview profile verification.
